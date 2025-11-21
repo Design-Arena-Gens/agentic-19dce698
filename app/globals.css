@@ -1,0 +1,46 @@
+:root {
+  --bg: #0b1020;
+  --card: #111736;
+  --text: #e8f0ff;
+  --muted: #a8b2c1;
+  --accent: #7c5cff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  padding: 0;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, \"Apple Color Emoji\", \"Segoe UI Emoji\";
+}
+
+.container {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: 3rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.125rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
